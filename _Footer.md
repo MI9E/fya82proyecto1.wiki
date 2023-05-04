@@ -3,4 +3,6 @@
 -una bomba
 - binilo 
 -marcadores
--palos de chuso 
+-palos de chuso
+
+
